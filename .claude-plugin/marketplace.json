@@ -1,0 +1,14 @@
+{
+  "name": "concentration",
+  "description": "Claude skill for focus and performance: one goal, lean context, the smallest complete change, proof before claims, short answers. Distilled from the 50 most-starred Claude skill repositories.",
+  "owner": {
+    "name": "franwwwww"
+  },
+  "plugins": [
+    {
+      "name": "concentration",
+      "source": "./",
+      "description": "Claude skill for focus and performance: one goal, lean context, the smallest complete change, proof before claims, short answers. Distilled from the 50 most-starred Claude skill repositories."
+    }
+  ]
+}

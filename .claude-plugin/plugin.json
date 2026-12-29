@@ -1,0 +1,18 @@
+{
+  "name": "concentration",
+  "version": "1.0.0",
+  "description": "Claude skill for focus and performance: one goal, lean context, the smallest complete change, proof before claims, short answers. Distilled from the 50 most-starred Claude skill repositories.",
+  "author": {
+    "name": "franwwwww"
+  },
+  "homepage": "https://github.com/franwwwww/concentration",
+  "repository": "https://github.com/franwwwww/concentration",
+  "license": "MIT",
+  "keywords": [
+    "claude-skills",
+    "agent-skills",
+    "focus",
+    "productivity",
+    "context-engineering"
+  ]
+}
